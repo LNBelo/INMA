@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 source: https://servicos.jbrj.gov.br/flora/
+nova versão: https://servicos.jbrj.gov.br/v2/flora/
 
 Script que faz consultas a API do Reflora
 
